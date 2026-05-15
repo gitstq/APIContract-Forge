@@ -1,0 +1,14 @@
+# APIContract-Forge - Python Dependencies
+# Note: This tool is designed to work with zero external dependencies
+# The following are optional dependencies for enhanced functionality
+
+# Optional: For running generated Python tests
+# requests>=2.25.0
+# jsonschema>=3.2.0
+
+# Optional: For development and testing
+# pytest>=6.0.0
+# pytest-cov>=2.10.0
+# black>=21.0
+# flake8>=3.9.0
+# mypy>=0.900
